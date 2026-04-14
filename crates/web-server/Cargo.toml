@@ -41,5 +41,5 @@ lettre = { version = "0", default-features = false,  features = ["rustls-tls", "
 axum_typed_multipart = { version = "0.15.1", default-features = false }
 
 [dev-dependencies]
-time = "0.3.36"
+time = "0.3.47"
 
